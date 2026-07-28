@@ -6,7 +6,7 @@ A responsive recipe page built as part of a Frontend Mentor challenge. This proj
 
 ![Recipe Page Screenshot](./screenshot.jpg)
 
-> Replace `screenshot.png` with your project screenshot.
+> This is `screenshot` from the project.
 
 ## 🔗 Links
 
