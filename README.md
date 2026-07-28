@@ -4,14 +4,14 @@ A responsive recipe page built as part of a Frontend Mentor challenge. This proj
 
 ## 📸 Screenshot
 
-![Recipe Page Screenshot](./screenshot.png)
+![Recipe Page Screenshot](./screenshot.jpg)
 
 > Replace `screenshot.png` with your project screenshot.
 
 ## 🔗 Links
 
-- **Solution URL:** https://github.com/your-username/recipe-page
-- **Live Site:** https://your-live-site-url.com
+- **Solution URL:** https://github.com/kirujaxx/recipe-page.git
+- **Live Site:** https://kirujaxx.github.io/recipe-page/
 
 ## 🚀 Built With
 
@@ -72,8 +72,8 @@ I want to continue improving my skills in:
 
 ## 👨‍💻 Author
 
-- GitHub: https://github.com/your-username
-- Frontend Mentor: https://www.frontendmentor.io/profile/your-username
+- GitHub: https://github.com/kirujaxx
+- Frontend Mentor: https://www.frontendmentor.io/profile/kirujaxx
 
 ---
 
